@@ -951,12 +951,18 @@ button {
   justify-content: center;
 }
 
-.tech-logo-icon {
+/* Correct square iCloudNet logo in hero section */
+
+.tech-center {
   width: 112px;
   height: 112px;
+  min-width: 112px;
+  min-height: 112px;
+  padding: 0;
+  box-sizing: border-box;
   background: #1769d2;
-  color: #ffffff;
   border-radius: 25px;
+  color: #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
