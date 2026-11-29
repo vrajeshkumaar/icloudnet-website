@@ -943,3 +943,25 @@ button {
     align-items: flex-start;
   }
 }
+/* Hero section - iCloudNet logo icon */
+
+.tech-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-logo-icon {
+  width: 112px;
+  height: 112px;
+  background: #1769d2;
+  color: #ffffff;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1;
+}
