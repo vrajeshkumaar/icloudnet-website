@@ -878,3 +878,68 @@ button {
     height: 48px;
   }
 }
+
+/* Address layout */
+
+.address-layout {
+  display: block;
+  margin-top: 35px;
+  text-align: left;
+}
+
+.address-information h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #10233f;
+  margin-bottom: 16px;
+}
+
+.business-address {
+  font-size: 18px;
+  line-height: 1.65;
+  color: #26364c;
+  margin-bottom: 12px;
+}
+
+.address-contact {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.address-contact a {
+  color: #10233f;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.address-contact a:hover {
+  color: #1769d2;
+}
+
+.contact-divider {
+  width: 1px;
+  height: 22px;
+  background: #aab3bf;
+}
+
+@media (max-width: 600px) {
+  .business-address {
+    font-size: 16px;
+  }
+
+  .address-contact {
+    gap: 10px;
+  }
+
+  .contact-divider {
+    display: none;
+  }
+
+  .address-contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
