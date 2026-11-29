@@ -770,3 +770,12 @@ button {
     align-items: flex-start;
   }
 }
+.brand-subtitle {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #68778b;
+  line-height: 1.2;
+}
