@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 403.33332 376.66666"
+   width="363"
+   height="339"
+   version="1.1"
+   id="svg20"
+   sodipodi:docname="icloudnet-logo icon.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview20"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.86487805"
+     inkscape:cx="-317.9639"
+     inkscape:cy="350.91653"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg20" />
+  <defs
+     id="defs11">
+    <linearGradient
+       id="iconBgGrad"
+       x1="79.077934"
+       y1="235.38803"
+       x2="79.077934"
+       y2="621.13409"
+       gradientTransform="scale(1.0369517,0.96436508)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#008efc"
+         id="stop1" />
+      <stop
+         offset="45%"
+         stop-color="#0066e6"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#002d9c"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="leftRibbonGrad"
+       x1="360.04419"
+       y1="182.06099"
+       x2="360.04419"
+       y2="265.43964"
+       gradientTransform="scale(0.527713,1.8949694)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#2986ff"
+         id="stop4" />
+      <stop
+         offset="32%"
+         stop-color="#b8dcff"
+         id="stop5" />
+      <stop
+         offset="70%"
+         stop-color="#ffffff"
+         id="stop6" />
+      <stop
+         offset="100%"
+         stop-color="#eef6ff"
+         id="stop7" />
+    </linearGradient>
+    <linearGradient
+       id="rightRibbonGrad"
+       x1="739.03809"
+       y1="169.92358"
+       x2="739.03809"
+       y2="253.30225"
+       gradientTransform="scale(0.527713,1.8949694)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0%"
+         stop-color="#eef6ff"
+         id="stop8" />
+      <stop
+         offset="30%"
+         stop-color="#ffffff"
+         id="stop9" />
+      <stop
+         offset="68%"
+         stop-color="#b8dcff"
+         id="stop10" />
+      <stop
+         offset="100%"
+         stop-color="#2986ff"
+         id="stop11" />
+    </linearGradient>
+    <filter
+       id="ribbonShadow"
+       x="-0.15000001"
+       y="-0.15000001"
+       width="1.35"
+       height="1.35">
+      <feDropShadow
+         dx="4"
+         dy="8"
+         stdDeviation="8"
+         flood-color="#001b66"
+         flood-opacity="0.32" />
+    </filter>
+    <clipPath
+       id="iconClip">
+      <rect
+         x="82"
+         y="227"
+         width="400"
+         height="372"
+         rx="82"
+         ry="82"
+         id="rect11" />
+    </clipPath>
+  </defs>
+  <g
+     id="icloudnet-icon"
+     clip-path="url(#iconClip)"
+     transform="translate(-79.304379,-224.47577)">
+    <rect
+       x="82"
+       y="227"
+       width="400"
+       height="372"
+       rx="82"
+       ry="82"
+       fill="url(#iconBgGrad)"
+       id="rect12"
+       style="fill:url(#iconBgGrad)" />
+    <polygon
+       points="482,599 280,599 390,310 482,380 "
+       fill="#001c70"
+       opacity="0.22"
+       id="polygon12" />
+    <path
+       d="m 275,332 c 50,-24 103,-38 137,-39 v 8 c -34,2 -86,17 -135,39 z"
+       fill="#ffffff"
+       opacity="0.92"
+       id="path12" />
+    <path
+       d="m 436,303 c 19,10 30,24 30,41 0,3 -1,6 -2,9 -4,-17 -15,-31 -31,-41 z"
+       fill="#ffffff"
+       opacity="0.88"
+       id="path13" />
+    <g
+       id="g16">
+      <path
+         d="m 190,366 c 0,-28 44,-28 44,0 v 86 c 0,26 -20,46 -44,51 z"
+         fill="url(#leftRibbonGrad)"
+         id="path14"
+         style="fill:url(#leftRibbonGrad)" />
+      <path
+         d="m 390,322 c 24,5 44,25 44,51 v 86 c 0,28 -44,28 -44,0 z"
+         fill="url(#rightRibbonGrad)"
+         id="path15"
+         style="fill:url(#rightRibbonGrad)" />
+      <path
+         d="m 190,374 c 0,-36 40,-56 70,-30 l 136,118 c 16,14 38,6 38,-16 v 12 c 0,36 -40,56 -70,30 L 228,370 c -16,-14 -38,-6 -38,16 z"
+         fill="#ffffff"
+         id="path16" />
+    </g>
+    <path
+       d="m 183,394 c -51,38 -75,80 -69,112 5,26 30,38 66,35 v -12 c -29,2 -49,-9 -53,-31 -5,-27 16,-64 56,-96 z"
+       fill="#ffffff"
+       id="path17" />
+    <path
+       d="m 218,525 c 44,-10 94,-29 137,-52 l 3,5 c -44,25 -95,46 -140,57 z"
+       fill="#ffffff"
+       opacity="0.92"
+       id="path18" />
+    <circle
+       cx="191"
+       cy="532"
+       r="19.5"
+       fill="#ffffff"
+       id="circle18" />
+    <circle
+       cx="416"
+       cy="303"
+       r="20.5"
+       fill="#ffffff"
+       id="circle19" />
+  </g>
+</svg>
