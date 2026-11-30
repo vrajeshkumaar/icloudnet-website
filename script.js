@@ -12,6 +12,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (menuToggle && navigation) {
 
+    function closeMenu() {
+      navigation.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.innerHTML = "&#9776;";
+    }
+
     menuToggle.addEventListener("click", function () {
 
       const isOpen = navigation.classList.toggle("active");
@@ -22,20 +28,13 @@ document.addEventListener("DOMContentLoaded", function () {
       );
 
       menuToggle.innerHTML = isOpen ? "&times;" : "&#9776;";
+
     });
 
     // Close menu after selecting a navigation link
     navigationLinks.forEach(function (link) {
 
-      link.addEventListener("click", function () {
-
-        navigation.classList.remove("active");
-
-        menuToggle.setAttribute("aria-expanded", "false");
-
-        menuToggle.innerHTML = "&#9776;";
-
-      });
+      link.addEventListener("click", closeMenu);
 
     });
 
@@ -43,13 +42,16 @@ document.addEventListener("DOMContentLoaded", function () {
     document.addEventListener("keydown", function (event) {
 
       if (event.key === "Escape") {
+        closeMenu();
+      }
 
-        navigation.classList.remove("active");
+    });
 
-        menuToggle.setAttribute("aria-expanded", "false");
+    // Close menu when switching to desktop layout
+    window.addEventListener("resize", function () {
 
-        menuToggle.innerHTML = "&#9776;";
-
+      if (window.innerWidth > 650) {
+        closeMenu();
       }
 
     });
