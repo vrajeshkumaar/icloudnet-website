@@ -1220,3 +1220,77 @@ button {
   padding: 6px 10px;
   border-radius: 6px;
 }
+
+
+/* ========================================
+   FLOATING CALL & WHATSAPP BUTTONS
+======================================== */
+
+.floating-contact {
+  position: fixed;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  z-index: 9999;
+}
+
+.floating-contact .call-float,
+.floating-contact .whatsapp-float {
+  width: 54px;
+  height: 54px;
+  min-width: 54px;
+  padding: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.floating-contact .call-float {
+  background: #1769d2;
+  border: 1px solid #1769d2;
+  color: #ffffff;
+  font-size: 23px;
+}
+
+.floating-contact .whatsapp-float {
+  background: #25d366;
+  border: 1px solid #25d366;
+  color: #ffffff;
+}
+
+.floating-contact .whatsapp-float svg {
+  width: 25px;
+  height: 25px;
+  stroke: currentColor;
+}
+
+.floating-contact .call-float:hover,
+.floating-contact .whatsapp-float:hover {
+  transform: translateY(-3px);
+  filter: brightness(0.92);
+}
+
+@media (max-width: 600px) {
+  .floating-contact {
+    right: 12px;
+    top: auto;
+    bottom: 90px;
+    transform: none;
+    gap: 10px;
+  }
+
+  .floating-contact .call-float,
+  .floating-contact .whatsapp-float {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+}
