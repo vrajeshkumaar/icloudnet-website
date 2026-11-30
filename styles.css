@@ -979,6 +979,11 @@ button {
   height: auto;
   object-fit: contain;
 }
+.tech-center {
+  background: transparent;
+  box-shadow: none;
+}
+
 .tech-center img {
   width: 100%;
   height: 100%;
