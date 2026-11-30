@@ -973,3 +973,9 @@ button {
   z-index: 3;
 }
 
+.logo-image {
+  display: block;
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+}
