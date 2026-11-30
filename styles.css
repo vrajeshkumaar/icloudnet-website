@@ -918,10 +918,11 @@ button {
 /* Header logo */
 .logo-image {
   display: block;
-  width: 36px;
-  height: 36px;
+  width: 170px;
+  height: auto;
+  max-height: 56px;
   object-fit: contain;
-}
+}}
 
 /* Hero section logo */
 .tech-center {
